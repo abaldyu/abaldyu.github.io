@@ -102,15 +102,25 @@ footer address {font:clamp(23px,2.6vw,38px)/1.2 var(--serif);margin-bottom:12px}
   .team article h3 {overflow-wrap: anywhere;}
 }
 
-/* Название и адрес приёма остаются рядом, фотография занимает отдельную колонку. */
-.hero {display:grid;grid-template-columns:minmax(0, 3fr) minmax(0, 2fr);gap:clamp(20px,5vw,76px);align-items:center;margin-top:0;padding:clamp(24px,4vw,55px) 0;background:transparent;color:var(--ink);border-bottom:1px solid var(--line)}
-.hero::before,.hero::after,.principal .identity::before {content:none}
-.hero .sculpture {position:static;width:100%;height:clamp(175px,20vw,270px);object-position:72% 25%;z-index:auto}
-.hero h1 {max-width:20ch;font-size:clamp(2.4rem,4.7vw,4.2rem)}
-.hero h1 span {color:var(--wine)}
-.hero .intro {color:var(--ink);margin-top:20px}
-.hero .direct {background:var(--wine);color:white;border:0;padding:10px 16px}
-.hero .direct:hover {background:#53232b}
+/* На широком экране заголовок размещён на тёмной части фотографии. */
+.hero {margin-top:16px; padding:clamp(44px,6vw,84px) clamp(28px,5vw,76px); min-height:clamp(360px,39vw,490px); display:flex; align-items:center}
+.hero::before {background:linear-gradient(90deg,#200c14f5 0%,#240e16d9 35%,#240e1652 65%,transparent 84%)}
+.hero h1 {max-width:16ch; font-size:clamp(2.8rem,5.2vw,4.9rem); text-wrap:balance}
+.hero .intro {margin-top:24px;line-height:1.55}
+.hero .intro a {color:inherit;text-decoration-color:#c5a781}
+.hero a:focus-visible {outline-color:#fff8ed}
+.hero .sculpture {object-position:72% 25%}
+.principal .identity::before {content:none}
+.team h2 {margin-bottom:clamp(20px,3vw,36px)}
+.team .principal {border-top:2px solid #98794f}
+.team article:not(.principal) .portrait img {width:100px;height:120px;padding:0;border:0}
+@media(max-width:760px){
+ .hero {display:block;padding:clamp(185px,42vw,265px) clamp(20px,5vw,36px) 30px;margin-top:8px;min-height:0}
+ .hero .sculpture {display:block;height:74%;object-position:right top}
+ .hero::before {background:linear-gradient(0deg,#210e13 20%,rgba(33,14,19,.98) 37%,rgba(33,14,19,.85) 51%,rgba(33,14,19,.08) 76%)}
+ .hero h1 {font-size:clamp(2.22rem,7.8vw,3.8rem);max-width:18ch}
+ .hero .intro {margin-top:14px}
+}
 .team .principal {grid-template-columns:minmax(124px,175px) minmax(0,1fr);align-content:start}
 .team .principal .identity,.team .principal .work {grid-column:2;grid-row:auto}
 .team .principal .work {border:0;padding:0;max-width:68ch}
@@ -118,9 +128,7 @@ footer address {font:clamp(23px,2.6vw,38px)/1.2 var(--serif);margin-bottom:12px}
 .team article .bio {font:400 1rem/1.6 var(--sans);color:var(--ink)}
 .bio + .bio {margin-top:.7em}
 @media(max-width:760px){
- .hero {grid-template-columns:1fr;padding:26px 0;gap:0}
- .hero .sculpture {display:none}
- .hero h1 {max-width:18ch}
+
  .team .principal {grid-template-columns:124px minmax(0,1fr)}
  .team .principal .work {grid-column:1/-1}
  .team .principal .identity {grid-column:2;grid-row:1}
