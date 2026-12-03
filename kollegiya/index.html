@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Карельская коллегия адвокатов С. В. Переплесниной">
 <meta property="og:description" content="Адвокаты в Петрозаводске с 2002 года. Личный приём на ул. Антикайнена, 20.">
-<meta property="og:image" content="https://abaldyu.github.io/kollegiya/img/hero-udostoverenie.jpg">
+<meta property="og:image" content="https://abaldyu.github.io/kollegiya/img/hero-znak-e.jpg">
 <link rel="canonical" href="https://abaldyu.github.io/kollegiya/">
 <meta name="theme-color" content="#44232c">
 <link rel="icon" href="img/logo.png">
@@ -58,6 +58,10 @@ main,.foot{width:var(--wrap);margin:auto}
 .hero h1 span{display:block;margin-top:.24em;font-size:.62em;color:#f0d3ab}
 .hero .intro{margin-top:24px;max-width:39ch;font-size:18px;line-height:1.55;color:#f2e8e0}
 .hero .intro a{color:inherit;text-decoration-color:#c5a781}
+.hero .requisites{display:block;margin-top:4px;font-size:13px;letter-spacing:.02em;color:#bfa995;font-variant-numeric:tabular-nums}
+.nowrap{white-space:nowrap}
+.office-phone{font-size:22px;margin-top:14px}
+.office-phone a{white-space:nowrap}
 .hero .since{display:block;margin-top:6px;font-size:15px;color:#d9c6b4}
 .cta{display:inline-block;margin-top:24px;padding:12px 20px;background:#f3e3c8;color:#33181c;border:1px solid #c4a475;font-weight:600;text-decoration:none}
 .cta:hover{background:#fff5e7;color:#33181c}
@@ -154,7 +158,7 @@ main,.foot{width:var(--wrap);margin:auto}
   .principal .identity{align-self:center}
   .principal .work{grid-column:1/-1;grid-row:2}
   .principal .phone{font-size:14px;padding-inline:2px}
-  .principal h3{font-size:clamp(1.45rem,6.4vw,2rem);overflow-wrap:anywhere}
+  .principal h3{font-size:clamp(1.2rem,6.2vw,2rem);hyphens:none;overflow-wrap:normal;white-space:nowrap}
   .practice{display:block}
   .practice h2{max-width:none;margin-bottom:18px}
   .practice summary{font-size:20px}
@@ -164,7 +168,8 @@ main,.foot{width:var(--wrap);margin:auto}
 }
 @media (max-width:520px){
   .grid{gap:28px 12px}
-  .lawyer h3{font-size:clamp(19px,5.4vw,25px);overflow-wrap:anywhere}
+  .lawyer h3{font-size:clamp(17px,5.2vw,25px);hyphens:none;overflow-wrap:normal;white-space:nowrap}
+  .principal h3 span,.lawyer h3 span{white-space:normal}
   .lawyer h3 span{font-size:14px}
   .lawyer .phone{font-size:14px;padding-inline:2px}
   .lawyer:has(details[open]){grid-column:1/-1}
@@ -173,23 +178,39 @@ main,.foot{width:var(--wrap);margin:auto}
   .entry .date{display:flex;align-items:baseline;gap:14px}
   .entry .what{margin:0}
 }
+@media (max-width:360px){.principal h3{font-size:16.5px}}
 </style>
 </head>
 <body>
 <header class="top">
   <a class="wordmark" href="#home"><img src="img/logo.png" alt="" width="41" height="32"><span>С. В. Переплесниной<small>Карельская коллегия адвокатов</small></span></a>
-  <nav class="desk" aria-label="Основная навигация"><a href="#team">Адвокаты</a><a href="#practice">Услуги</a><a href="#about">О коллегии</a><a href="#contacts">Контакты</a></nav>
-  <details class="mob"><summary>Меню</summary><nav aria-label="Меню"><div><a href="#team">Адвокаты</a><a href="#practice">Услуги</a><a href="#about">О коллегии</a><a href="#contacts">Контакты</a></div></nav></details>
+  <nav class="desk" aria-label="Основная навигация"><a href="#about">О коллегии</a><a href="#team">Адвокаты</a><a href="#practice">Услуги</a><a href="#contacts">Контакты</a></nav>
+  <details class="mob"><summary>Меню</summary><nav aria-label="Меню"><div><a href="#about">О коллегии</a><a href="#team">Адвокаты</a><a href="#practice">Услуги</a><a href="#contacts">Контакты</a></div></nav></details>
 </header>
 
 <main id="home">
   <section class="hero">
     <div>
       <h1>Карельская коллегия адвокатов<span>С. В. Переплесниной</span></h1>
-      <p class="intro">Личный приём в Петрозаводске<br><a href="#contacts">ул. Антикайнена, 20</a><span class="since">Работаем с 2002 года</span></p>
-      <a class="cta" href="#team">Телефоны адвокатов</a>
+      <p class="intro">Личный приём в Петрозаводске<br><a href="#contacts">ул. Антикайнена, 20</a><br>Телефон коллегии <a class="nowrap" href="tel:+78142761899">(8142) 76-18-99</a><span class="since">Работаем с 2002 года</span><span class="requisites">ИНН 1001045976 · КПП 1001011001</span></p>
+      <a class="cta" href="#team">Адвокаты и их телефоны</a>
     </div>
-    <img class="sculpture" src="img/hero-udostoverenie.webp" alt="" width="1800" height="1200" fetchpriority="high">
+    <img class="sculpture" src="img/hero-znak-e.webp" alt="" width="1800" height="1200" fetchpriority="high">
+  </section>
+
+  <section class="history" id="about">
+    <h2>О коллегии</h2>
+    <div class="entry">
+      <div class="date"><time datetime="2002">2002</time><span class="what">Основание коллегии</span></div>
+      <div>
+        <p>«Карельская коллегия адвокатов С.В. Переплесниной» организована в 2002 году учениками старейших карельских адвокатов, работавших во время СССР, и воспитавших не одно поколение достойных служителей российской адвокатуры. Опыт совместной работы с таким классиком карельской адвокатуры, как Владимир Ильич Розенгауз, в совершенстве владевшим навыками профессии, позволил нашей коллегии продолжить практическое наследие профессиональной адвокатуры.</p>
+        <p>В коллегии работают адвокаты, среди которых нет случайных в институте адвокатуры людей. Все адвокаты коллегии имеют необходимое для профессии высшее юридическое образование, обладая значительным практическим рабочим и житейским опытом. Несмотря на длительный стаж работы в адвокатуре, каждый адвокат коллегии постоянно повышает уровень своей профессиональной пригодности, понимая необходимость быть в курсе актуальной судебной практики и любых изменений в законодательстве.</p><p>Адвокаты коллегии не ограничивают себя узкой специализацией и профессионально работают по любому принятому поручению, независимо от того, какого оно правового характера и где подлежит реализации: при производстве предварительного расследования в полиции, следственном комитете или в судебных органах. В коллегии приветствуется консультационная работа граждан на личном приеме, как по предварительной договоренности, так и при непосредственном обращении заинтересованных лиц в офис коллегии.</p><p>На счету адвокатов коллегии множество побед, интересных правовых прецедентов, оправдательных приговоров и благодарностей.</p>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="date"><time datetime="2023-03-23">2023</time><span class="what">Почётная грамота</span></div>
+      <div><p>За сохранение и преумножение традиций адвокатуры, многолетнюю успешную работу по защите прав граждан и воспитание молодых кадров адвокатуры «Карельская коллегия адвокатов С.В. Переплесниной» 23 марта 2023 года награждена почетной грамотой Президента Адвокатской Палаты Республики Карелия.</p></div>
+    </div>
   </section>
 
   <section class="team" id="team">
@@ -206,8 +227,8 @@ main,.foot{width:var(--wrap);margin:auto}
         <a class="registry" href="https://advoprofil.ru/advokat/pereplesnina-svetlana-vasilevna/">Рег. № 10/154</a>
       </div>
       <div class="work">
-        <p class="bio">Коллегию возглавляет заслуженный юрист Республики Карелия адвокат Переплеснина Светлана Васильевна, для которой адвокатская деятельность на протяжении нескольких десятилетий после окончания вуза является единственной постоянной профессиональной деятельностью. Она имеет обширную практику по уголовным и сложным гражданским делам. Более 20 лет являлась членом квалификационной комиссии Адвокатской палаты Республики Карелия.</p>
-        <details class="record"><summary>Звания и награды</summary><p>За многолетний добросовестный труд решением Совета Федеральной палаты адвокатов РФ награждена Орденом верности адвокатскому долгу, медалью 1 степени «За заслуги в защите прав и свобод граждан», знаком отличия «Лучший наставник», Почетными грамотами Совета Федеральной Палаты Адвокатов РФ, Министерства юстиции РФ, Управления Министерства юстиции России по Республике Карелия, Адвокатской палаты Республики Карелия, Уполномоченного по правам человека в Республике Карелия.</p></details>
+        <p class="bio">Коллегию возглавляет Заслуженный юрист Республики Карелия адвокат Переплеснина Светлана Васильевна, для которой адвокатская деятельность на протяжении нескольких десятилетий после окончания ВУЗа является единственной постоянной профессиональной деятельностью. Она имеет обширную практику по уголовным и сложным гражданским делам. Более 20 лет являлась членом квалификационной комиссии Адвокатской палаты Республики Карелия.</p>
+        <p class="bio">За многолетний добросовестный труд решением Совета Федеральной палаты адвокатов РФ награждена Орденом верности адвокатскому долгу, медалью 1 степени «За заслуги в защите прав и свобод граждан», знаком отличия «Лучший наставник», Почетными грамотами Совета Федеральной Палаты Адвокатов РФ, Министерства юстиции РФ, Управления Министерства юстиции России по Республике Карелия, Адвокатской палаты Республики Карелия, Уполномоченного по правам человека в Республике Карелия.</p>
       </div>
     </article>
 
@@ -215,7 +236,7 @@ main,.foot{width:var(--wrap);margin:auto}
       <article class="lawyer">
         <div class="portrait"><img src="img/belogolovov.jpg" alt="Белоголовов Александр Олегович" width="480" height="600" loading="lazy"><a class="phone" href="tel:+79212284794" aria-label="Позвонить: Белоголовов Александр Олегович">+7 921 228-47-94</a></div>
         <div><h3>Белоголовов<span>Александр Олегович</span></h3><a class="registry" href="https://advoprofil.ru/advokat/belogolovov-aleksandr-olegovich/">Рег. № 10/298</a></div>
-        <details class="record"><summary>Об адвокате</summary><p>Адвокат Белоголовов Александр Олегович после окончания вуза и прохождения стажировки с 2007 года работает в коллегии в качестве адвоката. За многолетнюю добросовестную работу, профессиональные успехи награжден Почетными грамотами Федеральной Палаты адвокатов РФ и Адвокатской Палаты Республики Карелия.</p></details>
+        <details class="record"><summary>Об адвокате</summary><p>Адвокат Белоголовов Александр Олегович после окончания ВУЗа и прохождения стажировки с 2007 года работает в коллегии в качестве адвоката. За многолетнюю добросовестную работу, профессиональные успехи награжден Почетными грамотами Федеральной Палаты адвокатов РФ и Адвокатской Палаты Республики Карелия.</p></details>
       </article>
       <article class="lawyer">
         <div class="portrait"><img src="img/pryadko.jpg" alt="Прядко Григорий Валентинович" width="480" height="600" loading="lazy"><a class="phone" href="tel:+79114129304" aria-label="Позвонить: Прядко Григорий Валентинович">+7 911 412-93-04</a></div>
@@ -246,33 +267,14 @@ main,.foot{width:var(--wrap);margin:auto}
     </div>
   </section>
 
-  <section class="history" id="about">
-    <h2>О коллегии</h2>
-    <div class="entry">
-      <div class="date"><time datetime="2002">2002</time><span class="what">Основание коллегии</span></div>
-      <div>
-        <p>«Карельская коллегия адвокатов С.В. Переплесниной» организована в 2002 году учениками старейших карельских адвокатов, работавших во время СССР, и воспитавших не одно поколение достойных служителей российской адвокатуры. Опыт совместной работы с таким классиком карельской адвокатуры, как Владимир Ильич Розенгауз, в совершенстве владевшим навыками профессии, позволил нашей коллегии продолжить практическое наследие профессиональной адвокатуры.</p>
-        <details class="record"><summary>Работа коллегии</summary><p>В коллегии работают адвокаты, среди которых нет случайных в институте адвокатуры людей. Все адвокаты коллегии имеют необходимое для профессии высшее юридическое образование, обладая значительным практическим рабочим и житейским опытом. Несмотря на длительный стаж работы в адвокатуре, каждый адвокат коллегии постоянно повышает уровень своей профессиональной пригодности, понимая необходимость быть в курсе актуальной судебной практики и любых изменений в законодательстве.</p><p>Адвокаты коллегии не ограничивают себя узкой специализацией и профессионально работают по любому принятому поручению, независимо от того, какого оно правового характера и где подлежит реализации: при производстве предварительного расследования в полиции, следственном комитете или в судебных органах. В коллегии приветствуется консультационная работа граждан на личном приеме, как по предварительной договоренности, так и при непосредственном обращении заинтересованных лиц в офис коллегии.</p><p>На счету адвокатов коллегии множество побед, интересных правовых прецедентов, оправдательных приговоров и благодарностей.</p></details>
-      </div>
-    </div>
-    <div class="entry">
-      <div class="date"><time datetime="2023-03-23">2023</time><span class="what">Почётная грамота</span></div>
-      <div><p>За сохранение и преумножение традиций адвокатуры, многолетнюю успешную работу по защите прав граждан и воспитание молодых кадров адвокатуры «Карельская коллегия адвокатов С.В. Переплесниной» 23 марта 2023 года награждена почетной грамотой Президента Адвокатской Палаты Республики Карелия.</p></div>
-    </div>
-  </section>
 </main>
 
 <footer class="foot" id="contacts">
   <div class="reception">
     <h2>Личный приём</h2>
     <p>Можно прийти в офис или заранее договориться о встрече с адвокатом по телефону.</p>
-    <ul class="phones">
-      <li><span>Переплеснина С. В.</span><a href="tel:+79212230915">+7 921 223-09-15</a></li>
-      <li><span>Белоголовов А. О.</span><a href="tel:+79212284794">+7 921 228-47-94</a></li>
-      <li><span>Прядко Г. В.</span><a href="tel:+79114129304">+7 911 412-93-04</a></li>
-      <li><span>Хилькевич В. А.</span><a href="tel:+79114030081">+7 911 403-00-81</a></li>
-      <li><span>Яценко В. Н.</span><a href="tel:+79212265777">+7 921 226-57-77</a></li>
-    </ul>
+    <p class="office-phone">Телефон коллегии <a href="tel:+78142761899">(8142) 76-18-99</a></p>
+    <p>Мобильные телефоны адвокатов — <a href="#team">под их фотографиями</a>.</p>
   </div>
   <div class="office">
     <address><small>185000, Республика Карелия, Петрозаводск</small>ул. Антикайнена, 20</address>
